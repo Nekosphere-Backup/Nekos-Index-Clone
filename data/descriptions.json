@@ -478,7 +478,14 @@
   {
     "url": "https://github.com/mihonapp/mihon",
     "title": "Mihon",
-    "description": "Mihon is a Manga Anime & Manga Apps app or resource."
+    "description": "Free and open source manga reader for Android",
+    "socials": [
+      {
+        "url": "https://discord.gg/mihon",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
   },
   {
     "url": "https://github.com/Suwayomi/Suwayomi-Server",
@@ -488,7 +495,8 @@
   {
     "url": "https://github.com/xgi/houdoku",
     "title": "Houdoku",
-    "description": "Houdoku is a Manga Anime & Manga Apps app or resource."
+    "description": "Manga reader and library manager for the desktop",
+    "website": "https://houdoku.org"
   },
   {
     "url": "https://github.com/manga-download/haruneko",
@@ -498,22 +506,60 @@
   {
     "url": "https://github.com/LagradOst/QuickNovel",
     "title": "QuickNovel",
-    "description": "QuickNovel is a Novels Anime & Manga Apps app or resource."
+    "description": "Android app for downloading novels",
+    "socials": [
+      {
+        "url": "https://discord.gg/5Hus6fM",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
   },
   {
     "url": "https://github.com/lncrawl/lightnovel-crawler",
     "title": "LnCrawler",
-    "description": "LnCrawler is a Novels Anime & Manga Apps app or resource."
+    "description": "Generate and download e-books from online sources.",
+    "website": "https://lncrawl.bitanon.dev/"
   },
   {
     "url": "https://github.com/5rahim/seanime",
     "title": "Seanime",
-    "description": "Seanime is an Anime Anime & Manga Apps app or resource."
+    "description": "Open-source media server with a web interface and desktop app for anime and manga.",
+    "website": "https://seanime.app",
+    "socials": [
+      {
+        "url": "https://discord.gg/Aruz7wdAaf",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
   },
   {
     "url": "https://github.com/RyanYuuki/AnymeX",
     "title": "AnymeX",
-    "description": "AnymeX is an Anime Anime & Manga Apps app or resource."
+    "description": "An Open Source app for Tracking Multi Service (AL, MAL, SIMKL)",
+    "socials": [
+      {
+        "url": "https://discord.gg/GKVvSyXDUD",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://t.me/AnymeX_Discussion",
+        "type": "telegram",
+        "label": "Telegram"
+      },
+      {
+        "url": "https://www.reddit.com/r/AnymeX_/",
+        "type": "reddit",
+        "label": "Reddit"
+      },
+      {
+        "url": "https://discord.gg/hDwQ3heJ8V",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
   },
   {
     "url": "https://github.com/kodjodevf/mangayomi",
@@ -1872,7 +1918,15 @@
   {
     "url": "https://github.com/MALSync/MALSync",
     "title": "MAL-sync",
-    "description": "MAL-sync is a Browser Tracking & Sync Tools app or resource."
+    "description": "Integrates MyAnimeList/AniList/Kitsu/Simkl into various sites, with auto episode tracking.",
+    "website": "https://malsync.moe",
+    "socials": [
+      {
+        "url": "https://discord.com/invite/cTH4yaw",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
   },
   {
     "url": "https://saucenao.com",
@@ -1897,7 +1951,15 @@
   {
     "url": "https://github.com/erengy/taiga",
     "title": "Taiga",
-    "description": "Taiga is a Desktop Tracking & Sync Tools app or resource."
+    "description": "A lightweight anime tracker for Windows",
+    "website": "https://taiga.moe",
+    "socials": [
+      {
+        "url": "https://discord.gg/yeGNktZ",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
   },
   {
     "url": "https://github.com/z411/trackma",
@@ -3231,7 +3293,19 @@
   {
     "url": "https://github.com/partout-io/passepartout",
     "title": "Passepartout",
-    "description": "A user-friendly, open-source VPN client supporting multiple protocols."
+    "description": "A user-friendly, open-source VPN client supporting multiple protocols.",
+    "socials": [
+      {
+        "url": "https://twitter.com/keeshux",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://www.reddit.com/r/passepartout",
+        "type": "reddit",
+        "label": "Reddit"
+      }
+    ]
   },
   {
     "url": "https://github.com/WireGuard/wireguard-apple",
@@ -3306,7 +3380,25 @@
   {
     "url": "https://github.com/open-webui/open-webui",
     "title": "Open WebUI",
-    "description": "Open WebUI is a Chat AI & Chatbots app or resource."
+    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+    "website": "https://openwebui.com",
+    "socials": [
+      {
+        "url": "https://discord.gg/5rJgQTnV4s",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://www.reddit.com/r/OpenWebUI/",
+        "type": "reddit",
+        "label": "Reddit"
+      },
+      {
+        "url": "https://x.com/OpenWebUI",
+        "type": "x",
+        "label": "X"
+      }
+    ]
   },
   {
     "url": "https://github.com/mckaywrigley/chatbot-ui",
@@ -5169,7 +5261,19 @@
     "url": "https://github.com/Nekomo-App/Nekos-Index/issues/new/choose",
     "title": "Suggest a Resource",
     "description": "A curated directory of useful websites, apps, tools, and open-source resources.",
-    "website": "https://n3k0s-index.netlify.app"
+    "website": "https://n3k0s-index.netlify.app",
+    "socials": [
+      {
+        "url": "https://t.me/nekomoapp",
+        "type": "telegram",
+        "label": "Telegram"
+      },
+      {
+        "url": "https://discord.com/invite/E4Ezmgg7Ka",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
   },
   {
     "url": "https://github.com/Igglybuff/awesome-piracy",
@@ -6668,7 +6772,14 @@
   {
     "url": "https://github.com/Orkas-AI/Orkas",
     "title": "Orkas",
-    "description": "Orkas is an open-source, local-first desktop AI workforce. A Commander turns goals into executable plans and coordinates specialist agents for research, coding, data analysis and documents."
+    "description": "Orkas is an open-source, local-first desktop AI workforce. A Commander turns goals into executable plans and coordinates specialist agents for research, coding, data analysis and documents.",
+    "socials": [
+      {
+        "url": "https://x.com/leochenpm",
+        "type": "x",
+        "label": "X"
+      }
+    ]
   },
   {
     "url": "https://piccollages.com",
@@ -6688,22 +6799,72 @@
   {
     "url": "https://github.com/Nekomo-App/Zangetsu",
     "title": "Zangetsu",
-    "description": "Zangetsu is a Open Source Streaming Apps (Multi-platform) app or resource."
+    "description": "Free, open-source app for anime, movies, series, manga and light novels — on Android, Android TV and iOS (beta).",
+    "website": "https://zangetsu.online",
+    "socials": [
+      {
+        "url": "https://discord.gg/hey6vz9kg6",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://www.reddit.com/r/ZangetsuOfficial/s/JgDHfIOlIT",
+        "type": "reddit",
+        "label": "Reddit"
+      },
+      {
+        "url": "https://t.me/ZangetsuStream",
+        "type": "telegram",
+        "label": "Telegram"
+      }
+    ]
   },
   {
     "url": "https://github.com/Nekomo-App/Nekomo",
     "title": "Nekomo",
-    "description": "Nekomo is a Open Source Anime & Manga Apps app or resource."
+    "description": "The official Nekomo Android and Android TV anime & manga client. Discover, track, watch, and read using your own external sources and extensions.",
+    "website": "https://nekomoapp.netlify.app",
+    "socials": [
+      {
+        "url": "https://discord.com/invite/E4Ezmgg7Ka",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://t.me/nekomoapp",
+        "type": "telegram",
+        "label": "Telegram"
+      },
+      {
+        "url": "https://discord.gg/YgeFkTMmxh",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
   },
   {
     "url": "https://github.com/Nekomo-App/HimitsuX",
     "title": "HimitsuX",
-    "description": "HimitsuX is a Open Source Anime & Manga Apps app or resource."
+    "description": "HimitsuX — modernised anime & manga client for Android and Android TV. Community-driven fork of Himitsu/Dantotsu maintained by N𝖊kō𝖘𝖕𝖍𝖊𝖗𝖊. Ships no sources; you add extension repositories yourself.",
+    "website": "https://nekomoapp.netlify.app/himitsux.html",
+    "socials": [
+      {
+        "url": "https://discord.com/invite/E4Ezmgg7Ka",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://t.me/nekomoapp",
+        "type": "telegram",
+        "label": "Telegram"
+      }
+    ]
   },
   {
     "url": "https://github.com/Nekomo-App/Nekozumi",
     "title": "Nekozumi",
-    "description": "Nekozumi is a Open Source Anime & Manga Apps app or resource."
+    "description": "Nekozumi — simple, free open-source manga reader for Android 5.0+. COMING SOON — in development.",
+    "website": "https://nekomoapp.netlify.app/nekozumi.html"
   },
   {
     "url": "https://github.com/MarshMeadow/KamyTV",
@@ -6728,12 +6889,14 @@
   {
     "url": "https://github.com/Nekomo-App/NekoShield",
     "title": "NekoShield",
-    "description": "NekoShield is a Ad & Tracking Blockers app or resource."
+    "description": "Private DNS filter & ad-blocker for Android + Android TV — local DNS VPN, DoT/DoH/custom upstreams, categorized blocklists, per-app bypass, diagnostics, in-app updater. No accounts, no analytics.",
+    "website": "https://nekomoapp.netlify.app/nekoshield.html"
   },
   {
     "url": "https://github.com/Nekomo-App/NEX",
     "title": "NEX (Extension Exchange)",
-    "description": "NEX (Extension Exchange) is a Open Source Android Apps app or resource."
+    "description": "NEX (Nekomo Extension Exchange): manage repositories, extensions and sources for Nekomo, Mihon, Aniyomi, CloudStream and Zangetsu. Ships with no repositories.",
+    "website": "https://nekomoapp.netlify.app/sources"
   },
   {
     "url": "https://github.com/MarshMeadow/NekoDim",
@@ -6743,12 +6906,14 @@
   {
     "url": "https://github.com/Nekomo-App/dantotsu-updater",
     "title": "Dantotsu Updater",
-    "description": "Dantotsu Updater is a Open Source Android Apps app or resource."
+    "description": "Automatically Builds Dantotsu Dev Branch",
+    "website": "https://git.rebelonion.dev/rebelonion/Dantotsu/src/branch/dev"
   },
   {
     "url": "https://github.com/Nekomo-App/Neko-Run",
     "title": "Neko-Run",
-    "description": "Neko-Run is a Open Source Gaming app or resource."
+    "description": "A Chrome-dino style pixel cat runner by the Nekomo community. Dodge cucumbers and crows, grab fish, and chase a high score.",
+    "website": "https://nekomoapp.netlify.app/neko-run.html"
   },
   {
     "url": "https://xspottv.netlify.app",
@@ -6759,5 +6924,486 @@
     "url": "https://github.com/MarshMeadow/RemoDB-mod",
     "title": "RemoDB Mod",
     "description": "RemoDB Mod is a App Modding & Patched Clients app or resource."
+  },
+  {
+    "url": "https://github.com/0xERR0R/blocky",
+    "title": "Blocky",
+    "description": "Fast and lightweight DNS proxy as ad-blocker for local network with many features",
+    "website": "https://0xERR0R.github.io/blocky/"
+  },
+  {
+    "url": "https://github.com/Nekomo-App/dantotsu-updater-web",
+    "title": "Dantotsu Updater (Source)",
+    "description": "dantotsu app updater web.",
+    "website": "https://dantotsu-app-updater.vercel.app/",
+    "socials": [
+      {
+        "url": "https://discord.gg/FpwpYPJAy9",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://t.me/+gzBCQExtLQo1YTNh",
+        "type": "telegram",
+        "label": "Telegram"
+      },
+      {
+        "url": "https://t.me/dantotsu_updater",
+        "type": "telegram",
+        "label": "Telegram"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/clementine-player/Clementine",
+    "title": "Clementine",
+    "description": ":tangerine: Clementine Music Player",
+    "website": "https://www.clementine-player.org/"
+  },
+  {
+    "url": "https://github.com/ytdl-org/youtube-dl",
+    "title": "youtube-dl",
+    "description": "Command-line program to download videos from YouTube.com and other video sites",
+    "website": "http://ytdl-org.github.io/youtube-dl/"
+  },
+  {
+    "url": "https://github.com/Pianist13r/console-gyro-bridge",
+    "title": "Console Gyro Bridge",
+    "description": "Use the Nintendo Switch console's own gyroscope for motion controls in handheld mode, including with controllers that have no motion sensors.",
+    "website": "https://t.me/ConsoleGyroBridge",
+    "socials": [
+      {
+        "url": "https://t.me/ConsoleGyroBridge",
+        "type": "telegram",
+        "label": "Telegram"
+      },
+      {
+        "url": "https://t.me/ConsoleGyroBridge/3",
+        "type": "telegram",
+        "label": "Telegram"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/israpps/wLaunchELF_ISR",
+    "title": "wLaunchELF",
+    "description": "Stable fork of the most famous file browser for Playstation 2",
+    "website": "https://israpps.github.io/projects/wlaunchelf-isr"
+  },
+  {
+    "url": "https://github.com/PS2Homebrew/Neutrino",
+    "title": "Neutrino",
+    "description": "Small, Fast and Modular PS2 Device Emulator"
+  },
+  {
+    "url": "https://github.com/MechaResearch/MechaPwn",
+    "title": "MechaPwn",
+    "socials": [
+      {
+        "url": "https://twitter.com/balika011",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://discord.gg/CVFUa9xh6B",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/israpps/PlayStation2-Basic-BootLoader",
+    "title": "PS2BBL",
+    "description": "Basic Bootloader for PS2, PSX-DESR",
+    "website": "https://israpps.github.io/PlayStation2-Basic-BootLoader/"
+  },
+  {
+    "url": "https://github.com/DacoTaco/priiloader",
+    "title": "Priiloader",
+    "description": "A Wii homebrew application that can prevent and fix some user level bricks"
+  },
+  {
+    "url": "https://github.com/wiidev/usbloadergx",
+    "title": "USB Loader GX",
+    "description": "This version of USB Loader GX supersedes the SourceForge version, which was last updated in 2019.",
+    "website": "https://gbatemp.net/threads/149922"
+  },
+  {
+    "url": "https://github.com/Fledge68/WiiFlow_Lite",
+    "title": "WiiFlow Lite",
+    "description": "My mod of the Wii USB Loader WiiFlow"
+  },
+  {
+    "url": "https://github.com/FIX94/Nintendont",
+    "title": "Nintendont",
+    "description": "A Wii Homebrew Project to play GC Games on Wii and vWii on Wii U"
+  },
+  {
+    "url": "https://github.com/FullMetal5/bluebomb",
+    "title": "BlueBomb",
+    "description": "A Bluetooth exploit for the Nintendo Wii.",
+    "socials": [
+      {
+        "url": "https://discord.gg/MYm9kB7",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emukidid/cleanrip",
+    "title": "CleanRip",
+    "description": "Disc Backup Tool for GC/Wii Discs"
+  },
+  {
+    "url": "https://github.com/Fail0verflow/hbc",
+    "title": "The Homebrew Channel",
+    "description": "The Homebrew Channel - open source edition"
+  },
+  {
+    "url": "https://github.com/wiiu-env/Tiramisu",
+    "title": "Tiramisu"
+  },
+  {
+    "url": "https://github.com/GaryOderNichts/Bloopair",
+    "title": "Bloopair",
+    "description": "Allows connecting controllers from other consoles like native Wii U Pro Controllers on the Wii U"
+  },
+  {
+    "url": "https://github.com/PSP-Archive/ARK-4",
+    "title": "ARK-4",
+    "description": "Next Generation Custom Firmware for the PSP and Vita's ePSP."
+  },
+  {
+    "url": "https://github.com/TheOfficialFloW/PPPwn",
+    "title": "PPPwn",
+    "description": "PPPwn - PlayStation 4 PPPoE RCE"
+  },
+  {
+    "url": "https://github.com/LightningMods/Itemzflow",
+    "title": "Itemzflow",
+    "description": "PS4 Game manager and Home menu alternative made using Open Source tools",
+    "socials": [
+      {
+        "url": "https://twitter.com/Masterzorag",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://discord.gg/GvzDdx9GTc",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://twitter.com/flat_z",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://twitter.com/SocraticBliss",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://twitter.com/TheoryWrong",
+        "type": "x",
+        "label": "X"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/SKGleba/VitaDeploy",
+    "title": "VitaDeploy",
+    "description": "Toolbox that makes homebrewing the PS Vita easier"
+  },
+  {
+    "url": "https://github.com/soarqin/finalhe",
+    "title": "FinalHE",
+    "description": "Final h-encore, a tool to push h-encore exploit for PS VITA/PS TV automatically"
+  },
+  {
+    "url": "https://github.com/TheOfficialFloW/Adrenaline",
+    "title": "Adrenaline",
+    "description": "Custom Firmware 6.61 Adrenaline for the PSP Emulator"
+  },
+  {
+    "url": "https://github.com/TheOfficialFloW/VitaShell",
+    "title": "VitaShell",
+    "description": "Multi-functional file manager for PS Vita"
+  },
+  {
+    "url": "https://github.com/SKGleba/iTLS-Enso",
+    "title": "iTLS-Enso",
+    "description": "Adds TLS v1.2 to Enso enabled devices"
+  },
+  {
+    "url": "https://github.com/socram8888/tonyhax",
+    "title": "tonyhax",
+    "description": "PS1 savegame exploit"
+  },
+  {
+    "url": "https://github.com/brad-lin/FreePSXBoot",
+    "title": "FreePSXBoot",
+    "description": "Exploit to allow loading arbitrary code on the PSX using only a memory card (no game needed)",
+    "socials": [
+      {
+        "url": "https://discord.gg/QByKPpH",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/JonathanDotCel/NOTPSXSerial",
+    "title": "Unirom",
+    "description": "\"NoPS\" -- Serial/TTY suite for Unirom 8 featuring kernel-resident debugging, cart/EEPROM flasher, .exe/.elf upload, memcard tools, peeks, pokes, dumps and bugs! GDB TCP/UART bridge in progress."
+  },
+  {
+    "url": "https://github.com/FreeMyXe/FreeMyXe",
+    "title": "FreeMyXe / BadUpdate",
+    "description": "XBOX 360 executable designed to apply freedom-unlocking patches based on xeBuild to the kernel and hypervisor."
+  },
+  {
+    "url": "https://github.com/Byrom90/XeUnshackle",
+    "title": "XeUnshackle",
+    "description": "Custom Xbox 360 app designed to be used with the Xbox360BadUpdate exploit. Applies a set of HV/Kernel patches & loads the Dashlaunch system module (launch.xex)."
+  },
+  {
+    "url": "https://github.com/XboxDev/endgame-exploit",
+    "title": "ENDGAME",
+    "description": "A modern dashboard exploit for the original Microsoft Xbox.",
+    "socials": [
+      {
+        "url": "https://twitter.com/shutterbug20002",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://twitter.com/gaasedelen",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://twitter.com/xbox7887",
+        "type": "x",
+        "label": "X"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/Team-Resurgent/PrometheOS-Firmware",
+    "title": "PrometheOS",
+    "socials": [
+      {
+        "url": "https://discord.gg/VcdSfajQGK",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/xbmc4xbox/kodi4xbox",
+    "title": "XBMC4Xbox",
+    "description": "Kodi for Original Xbox"
+  },
+  {
+    "url": "https://github.com/DC-SWAT/DreamShell",
+    "title": "DreamShell",
+    "description": "Operating system for the Sega Dreamcast, NAOMI and NAOMI 2",
+    "website": "http://www.dc-swat.ru"
+  },
+  {
+    "url": "https://github.com/suloku/gcmm",
+    "title": "GCMM",
+    "description": "A gamecube/wii memory card manager"
+  },
+  {
+    "url": "https://github.com/profi200/open_agb_firm",
+    "title": "open_agb_firm",
+    "description": "open_agb_firm is a bare metal app for running GBA homebrew/games using the 3DS builtin GBA hardware."
+  },
+  {
+    "url": "https://github.com/astronautlevel2/Anemone3DS",
+    "title": "Anemone3DS",
+    "description": "A theme and boot splash manager for the Nintendo 3DS console",
+    "socials": [
+      {
+        "url": "https://discord.gg/C29hYvh",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://discord.gg/2hUQwXz",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/WerWolv/Tesla-Menu",
+    "title": "Tesla Menu",
+    "description": "The Nintendo Switch overlay menu"
+  },
+  {
+    "url": "https://github.com/WerWolv/EdiZon",
+    "title": "EdiZon",
+    "description": "💡 A homebrew save management, editing tool and memory trainer for Horizon (Nintendo Switch)",
+    "socials": [
+      {
+        "url": "https://discord.gg/qyA38T8",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/retronx-team/sys-clk",
+    "title": "sys-clk",
+    "description": "Nintendo Switch homebrew overclocking/underclocking system module and frontend"
+  },
+  {
+    "url": "https://github.com/ndeadly/MissionControl",
+    "title": "MissionControl",
+    "description": "Use controllers from other consoles natively on your Nintendo Switch via Bluetooth. No dongles or other external hardware neccessary.",
+    "socials": [
+      {
+        "url": "https://discord.gg/gegfNZ5Ucz",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/DS-Homebrew/hiyaCFW",
+    "title": "hiyaCFW",
+    "description": "World's FIRST Nintendo DSi CFW!",
+    "socials": [
+      {
+        "url": "https://discord.gg/fCzqcWteC4",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/DS-Homebrew/GodMode9i",
+    "title": "GodMode9i",
+    "description": "GodMode9i Explorer - A full access file browser for the Nintendo DS and DSi consoles :godmode:",
+    "website": "https://wiki.ds-homebrew.com/godmode9i/",
+    "socials": [
+      {
+        "url": "https://discord.gg/fCzqcWteC4",
+        "type": "discord",
+        "label": "Discord"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/DS-Homebrew/nds-bootstrap",
+    "title": "nds-bootstrap",
+    "description": "Boot an nds file",
+    "website": "https://wiki.ds-homebrew.com/nds-bootstrap/",
+    "socials": [
+      {
+        "url": "https://discord.gg/fCzqcWteC4",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://twitter.com/TimeLordJean",
+        "type": "x",
+        "label": "X"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/Zarh/ManaGunZ",
+    "title": "ManaGunZ",
+    "description": "ManaGunZ"
+  },
+  {
+    "url": "https://github.com/bucanero/apollo-ps3",
+    "title": "Apollo Save Tool",
+    "description": "Apollo Save Tool (PS3)",
+    "website": "http://www.bucanero.com.ar/",
+    "socials": [
+      {
+        "url": "https://twitter.com/dparrino",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://x.com/Akela_1979",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://x.com/TheheroGAC",
+        "type": "x",
+        "label": "X"
+      },
+      {
+        "url": "https://x.com/Cloud0835",
+        "type": "x",
+        "label": "X"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/SKGleba/yamt-vita",
+    "title": "YAMT",
+    "description": "Yet another (re)mount tool for PSP2 Vita and Dolce"
+  },
+  {
+    "url": "https://github.com/Xpl0itU/savemii",
+    "title": "SaveMii",
+    "description": "Savegame manager for the Nintendo Wii U"
+  },
+  {
+    "url": "https://github.com/Kazade/dreampi",
+    "title": "DreamPi",
+    "description": "A daemon that creates a bridge between a Dreamcast's Dial-up Modem, and the Internet via the Pi"
+  },
+  {
+    "url": "https://github.com/tpunix/SAROO",
+    "title": "SAROO",
+    "description": "SAROO is a SEGA Saturn HDloader"
+  },
+  {
+    "url": "https://github.com/x-station/xstation-releases",
+    "title": "XStation",
+    "description": "Firmware and loader updates for the xstation, as well as the installation guides"
+  },
+  {
+    "url": "https://github.com/Ryzee119/OpenXenium",
+    "title": "OpenXenium",
+    "description": "OpenXenium - Open Source Xenium Modchip CPLD replacement project for the Original Xbox"
+  },
+  {
+    "url": "https://github.com/hwfly-nx/firmware",
+    "title": "HWFly / Picofly"
+  },
+  {
+    "url": "https://github.com/Polprzewodnikowy/SummerCart64",
+    "title": "SummerCart64",
+    "description": "SummerCart64 - a fully open source N64 flashcart",
+    "website": "https://summercart64.dev",
+    "socials": [
+      {
+        "url": "https://discord.gg/8VNMKhxqQn",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://discord.gg/WqFgNWf",
+        "type": "discord",
+        "label": "Discord"
+      },
+      {
+        "url": "https://twitter.com/LuigiBlood",
+        "type": "x",
+        "label": "X"
+      }
+    ]
   }
 ]
